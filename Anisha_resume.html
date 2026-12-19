@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Anisha Jadhav - Amazon Style Resume</title>
+<style>
+    :root{
+      --amazon-black:#131921;
+      --amazon-dark:#232f3e;
+      --amazon-gold:#febd69;
+      --amazon-orange:#f08804;
+      --amazon-link:#007185;
+      --star:#ffa41c;
+      --success:#067d62;
+      --border:#e3e6e6;
+      --bg:#ffffff;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font:15px/1.58 Arial,Helvetica,sans-serif;color:#111;background:#f6f6f6}
+    .nav{background:var(--amazon-black);color:#fff;padding:10px 16px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+    .nav .brand{font-weight:700;font-size:20px;letter-spacing:.5px}
+    .nav .search{flex:1;min-width:240px;display:flex}
+    .nav input{flex:1;padding:8px;border:none;border-radius:4px 0 0 4px}
+    .nav button{padding:8px 12px;border:none;background:var(--amazon-gold);border-radius:0 4px 4px 0;cursor:pointer}
+    .nav a{color:#fff;text-decoration:none;opacity:.92}
+    .nav a:hover{text-decoration:underline}
+    .subnav{background:var(--amazon-dark);color:#fff;padding:8px 16px;font-size:14px}
+    .subnav a{color:#fff;text-decoration:underline}
+    .container{max-width:1180px;margin:18px auto;padding:0 16px}
+    .grid{display:grid;grid-template-columns:1.65fr 1fr;gap:20px;align-items:start}
+    .card{background:var(--bg);border:1px solid var(--border);border-radius:6px;box-shadow:0 1px 0 rgba(0,0,0,.04)}
+    .card .body{padding:18px}
+    .divider{height:1px;background:var(--border);margin:10px 0 16px}
+    .title{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .title h1{margin:0;font-size:30px}
+    .subtitle{margin:3px 0 0;color:#333;font-size:15px;font-weight:600}
+    .meta{color:#565959;font-size:13px}
+    .rating{color:var(--star);font-size:16px}
+    .small-gray{color:#777;font-size:12px}
+    .badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+    .badge{font-size:12px;padding:3px 9px;border-radius:12px;border:1px solid var(--border);display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+    .badge.choice{background:#232f3e;color:#fff;border-color:#232f3e}
+    .badge.green{background:#edfaf1;color:#0a6b3a;border-color:#b6e2c8}
+    .badge.gold{background:#fff7e6;color:#8a4b00;border-color:#f5cc8b}
+    h2.section{font-size:20px;margin:0 0 8px}
+    h3.role{margin:0;font-size:16px;line-height:1.35}
+    .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+    .jobhead{justify-content:space-between;align-items:flex-start}
+    article{margin-bottom:18px}
+    article:last-child{margin-bottom:0}
+    ul.bullets{margin:8px 0 0 18px;padding:0}
+    ul.bullets li{margin:4px 0}
+    .pill{display:inline-block;background:#eef2f7;border:1px solid #d7dfea;border-radius:999px;padding:2px 10px;font-size:12px;color:#334155}
+    .loc{color:#565959;font-size:13px;text-align:right}
+    aside .pricebox{padding:16px;border:1px solid var(--border);border-radius:8px}
+    .instock{color:var(--success);font-weight:700}
+    .cta{display:flex;flex-direction:column;gap:9px;margin:14px 0}
+    .btn{display:block;text-align:center;text-decoration:none;color:#111;padding:9px 14px;border-radius:8px;border:1px solid #d5d9d9;background:linear-gradient(#ffd814,#f9a41a);font-weight:700}
+    .btn.buy{background:linear-gradient(#ffa41c,#f08804)}
+    .sidebar-section{margin-top:13px}
+    .sidebar-section h4{margin:0 0 6px;font-size:15px}
+    .kv{margin:0 0 8px;color:#333}
+    .kv:last-child{margin-bottom:0}
+    .kv small{display:block;color:#666}
+    .list-tight{margin:6px 0 0 18px;padding:0}
+    .list-tight li{margin:3px 0}
+    .skills-grid{display:flex;flex-wrap:wrap;gap:6px}
+    a.link{color:var(--amazon-link);text-decoration:none}
+    a.link:hover{text-decoration:underline}
+    .statline{display:flex;gap:7px;flex-wrap:wrap;margin-top:6px;color:#565959;font-size:13px}
+    .statline span:not(:last-child)::after{content:" •";color:#999;margin-left:7px}
+    .footnote{font-size:12px;color:#666;margin-top:10px}
+    @media print{
+      .nav,.subnav,.cta,.footnote{display:none !important}
+      body{background:#fff;font-size:12px}
+      .container{max-width:none;margin:0;padding:0}
+      .grid{gap:12px;grid-template-columns:1.85fr 1fr}
+      .card,.pricebox{border-color:#ccc;box-shadow:none}
+      .card .body{padding:12px}
+      article{margin-bottom:11px}
+      ul.bullets li,.list-tight li{margin:2px 0}
+      .title h1{font-size:25px}
+      h2.section{font-size:17px}
+      h3.role{font-size:13px}
+    }
+    @media (max-width:900px){
+      .grid{grid-template-columns:1fr}
+      .loc{text-align:left}
+    }
+  
+    aside .sidebar-section .body > .kv:first-of-type{margin-top:0}
+</style>
+</head>
+<body>
+<div class="nav">
+<div class="brand">amazon</div>
+<div class="search">
+<input aria-label="resume search" placeholder="search: applied AI/ML researcher + data scientist + UCLA TA"/>
+<button type="button">Search</button>
+</div>
+<a href="#experience">Experience</a>
+<a href="#research">Research</a>
+<a href="#projects">Projects</a>
+<a href="#education">Education</a>
+</div>
+<div class="subnav">
+    Deliver to Los Angeles, CA • Contact: +1 (831) 220-1523 •
+    <a href="mailto:anishajadhav@g.ucla.edu">anishajadhav@g.ucla.edu</a> •
+    <a href="https://www.linkedin.com/in/anishajadhav/" rel="noreferrer" target="_blank">LinkedIn</a> •
+    <a href="https://github.com/anisha-04/" rel="noreferrer" target="_blank">GitHub</a> •
+    <a href="https://anishajadhav.com/" rel="noreferrer" target="_blank">Portfolio</a>
+</div>
+<div class="container">
+<div class="grid">
+<main class="card">
+<div class="body">
+<div class="title">
+<div>
+<h1>Anisha Jadhav</h1>
+<div class="subtitle">Applied AI/ML Researcher • UCLA MSCS • Data &amp; Automation</div>
+<div class="statline">
+<span>3+ years of experience</span>
+<span>8+ IEEE-indexed papers</span>
+<span>70+ peer reviews</span>
+</div>
+<div class="badges">
+<span class="badge choice">UCLA MSCS</span>
+<span class="badge green">AI/ML + LLMs</span>
+<span class="badge gold">Teaching @ UCLA</span>
+</div>
+</div>
+</div>
+<div class="divider"></div>
+<h2 class="section">About this candidate</h2>
+<p class="meta" style="font-size:14px;margin-top:0">
+            Curious, impact-driven Applied AI/ML researcher and UCLA M.S. Computer Science student with 3+ years of experience building practical AI, data, analytics, and automation solutions. Combines hands-on industry experience in enterprise data systems with research across LLMs, NLP, computer vision, deep learning, and applied machine learning, plus university-level teaching and mentoring.
+          </p>
+<div class="divider"></div>
+<section id="experience">
+<h2 class="section">Teaching, Research &amp; Work Experience</h2>
+<article>
+<div class="row jobhead">
+<h3 class="role">UCLA — Teaching Assistant, CS M146: Introduction to Machine Learning</h3>
+<span class="loc">Los Angeles, CA • Winter 2027</span>
+</div>
+<ul class="bullets">
+<li>Appointed Teaching Assistant for CS M146 under Prof. Kim for Winter 2027, supporting undergraduate instruction in core machine learning concepts and methods.</li>
+<li>Support course delivery through discussion sections, office hours, grading, student questions, and coordination with the instructional team.</li>
+</ul>
+</article>
+<article>
+<div class="row jobhead">
+<h3 class="role">UCLA — Teaching Assistant, CS M148: Introduction to Data Science</h3>
+<span class="loc">Los Angeles, CA • Fall 2026</span>
+</div>
+<ul class="bullets">
+<li>Led weekly discussion sections on regression, regularization, classification, clustering, PCA, model evaluation, and statistical modeling, translating mathematical concepts into interactive problem solving.</li>
+<li>Designed technical presentations, practice problems, and exam review sessions while providing individualized support through office hours, mentoring, and constructive feedback.</li>
+<li>Evaluated Python-based ML assignments and projects, statistical reasoning, model performance, and technical presentations using structured grading rubrics.</li>
+</ul>
+</article>
+<article>
+<div class="row jobhead">
+<h3 class="role">UCLA — Reader / Grader, CS 181: Theory of Computing</h3>
+<span class="loc">Los Angeles, CA • Fall 2026</span>
+</div>
+<ul class="bullets">
+<li>Assessed assignments and examinations covering automata theory, regular expressions, finite-state machines, formal languages, proof techniques, and computational theory.</li>
+<li>Identified logical gaps and conceptual errors and delivered precise rubric-based feedback while coordinating for fair, consistent grading.</li>
+</ul>
+</article>
+<article>
+<div class="row jobhead">
+<h3 class="role">UCLA — Reader / Grader, CS 174A: Introduction to Computer Graphics</h3>
+<span class="loc">Los Angeles, CA • Fall 2026</span>
+</div>
+<ul class="bullets">
+<li>Evaluated programming assignments and examinations in WebGL, JavaScript, 3D transformations, rendering, animation, and graphics mathematics.</li>
+<li>Reviewed graphics implementations, code-level issues, algorithmic logic, and rendering behavior while applying consistent assessment standards.</li>
+</ul>
+</article>
+<article>
+<div class="row jobhead">
+<h3 class="role">Goodwill of Silicon Valley — Finance Data Analyst, AI Automation &amp; Data Systems</h3>
+<span class="loc">San Jose, CA • Dec 2023 – Jun 2026</span>
+</div>
+<ul class="bullets">
+<li>Spearheaded enterprise data modernization as the sole data analyst, integrating 4,000+ datasets across 18 retail, e-commerce, and workforce programs using DOMO, Oracle NetSuite, SQL Server, Power BI, APIs, and cloud-hosted jobs.</li>
+<li>Built 100+ real-time KPI dashboards and analytical models for senior executives, improving decision-making speed by 70% and reducing reporting inconsistencies by 30%.</li>
+<li>Reduced DOMO data credits from 39K to 12K and improved reporting accuracy to 98% by optimizing SQL, ETL workflows, KPI logic, dashboard QA, and refresh monitoring.</li>
+<li>Designed and delivered training programs for 12+ cross-functional departmental teams, helping users adopt analytics systems, dashboards, and reporting workflows.</li>
+<li>Built AI-agent workflow automation and 12+ departmental applications for finance, retail, compliance, and reporting, including financial-close, multi-location P&amp;L, and data-impact governance workflows.</li>
+</ul>
+</article>
+<article>
+<div class="row jobhead">
+<h3 class="role">Adobe — Student Ambassador at UCLA</h3>
+<span class="loc">Remote, CA • Jul 2026 – Present</span>
+</div>
+<ul class="bullets"><li>Represent Adobe within the UCLA student community, promoting digital creativity, AI tools, and technical learning through campus engagement, workshops, and student-focused initiatives.</li><li>Collaborate with students and fellow ambassadors to communicate Adobe technologies, create educational content, and support peer learning through accessible demonstrations and resources.</li></ul>
+</article>
+<article>
+<div class="row jobhead">
+<h3 class="role">ThinkNeuro — Research Intern</h3>
+<span class="loc">Remote • Aug 2024 – Dec 2024</span>
+</div>
+<ul class="bullets">
+<li>Led computational scientometric analysis of AI-enabled neuroprosthetic spinal cord stimulation research, using Python, R Bibliometrix, VOSviewer, Scopus, and Web of Science for citation-network modeling, keyword clustering, and trend analysis.</li>
+</ul>
+</article>
+<article>
+<div class="row jobhead">
+<h3 class="role">CodeDay — Software Engineer Intern</h3>
+<span class="loc">Seaside, CA • Jan 2023 – Feb 2023</span>
+</div>
+<ul class="bullets">
+<li>Contributed features and bug fixes to FreeCodeCamp Classroom for a 40,000+ user open-source community and improved a Next.js teacher profile experience by 10%.</li>
+</ul>
+</article><article><div class="row jobhead"><h3 class="role">Girl Scouts of California’s Central Coast — Computer Science Mentor</h3><span class="loc">Remote, CA • Jan 2022 – May 2022</span></div><ul class="bullets"><li>Tutored 10+ Girl Scout students in Python, HTML, CSS, and coding logic through presentations and guided practice.</li><li>Conducted hands-on workshops, quizzes, coding challenges, and projects, increasing early computer science career interest by 90%.</li></ul></article>
+</section>
+</div>
+</main>
+<aside>
+<div class="card">
+<div class="body pricebox">
+<div class="instock">Currently at UCLA</div>
+<p class="kv" style="margin-top:6px"><strong>M.S. Computer Science</strong><br/><small>Applied AI/ML • Research • Teaching</small></p>
+<div class="cta">
+<a class="btn" href="https://github.com/anisha-04/" rel="noreferrer" target="_blank">View GitHub</a>
+<a class="btn buy" href="https://anishajadhav.com/" rel="noreferrer" target="_blank">View Portfolio</a>
+</div>
+<div class="small-gray">Also on <a class="link" href="https://www.linkedin.com/in/anishajadhav/" rel="noreferrer" target="_blank">LinkedIn</a> and <a class="link" href="https://scholar.google.com/citations?user=9uzp-28AAAAJ&amp;hl=en" rel="noreferrer" target="_blank">Google Scholar</a>.</div>
+</div>
+</div>
+<div class="card sidebar-section" id="education">
+<div class="body">
+<h4>EDUCATION</h4>
+<p class="kv"><strong>University of California, Los Angeles (UCLA)</strong><br/><small>M.S. Computer Science • Fall 2026 – Expected Spring 2028 • Los Angeles, CA</small></p>
+<p class="kv"><strong>California State University Monterey Bay</strong><br/><small>B.S. Computer Science • Data Science + Software Engineering • Aug 2019 – May 2023</small></p>
+<p class="kv"><small>GPA: 3.89/4.00 • Magna Cum Laude • Dean’s List</small></p>
+</div>
+</div>
+<div class="card sidebar-section">
+<div class="body">
+<h4>SKILLS</h4>
+<div class="skills-grid">
+<span class="pill">Python</span><span class="pill">MySQL</span><span class="pill">Java</span><span class="pill">SQL Server</span>
+<span class="pill">LLMs</span><span class="pill">RAG</span><span class="pill">AI Agents</span><span class="pill">NLP</span>
+<span class="pill">Deep Learning</span><span class="pill">TensorFlow</span><span class="pill">PyTorch</span><span class="pill">Scikit-learn</span>
+<span class="pill">Pandas</span><span class="pill">Power BI</span><span class="pill">DOMO</span><span class="pill">Oracle NetSuite</span>
+<span class="pill">ETL</span><span class="pill">AWS</span><span class="pill">Azure ML</span><span class="pill">Git/GitHub</span>
+<span class="pill">React</span><span class="pill">Next.js</span><span class="pill">APIs</span><span class="pill">Linux</span>
+</div>
+</div>
+</div>
+<div class="card sidebar-section" id="research">
+<div class="body">
+<h4>RESEARCH &amp; PUBLICATIONS</h4>
+<p class="kv"><strong>8 peer-reviewed conference publications</strong><br/><small>Selected work across AI/ML, LLMs, NLP, Computer Vision, Deep Learning &amp; Signal Processing</small></p>
+<ul class="list-tight pubs">
+<li><a class="link" href="https://ieeexplore.ieee.org/document/10939327" rel="noreferrer" target="_blank">Evaluation of Transfer Learning for Visual Multiple Target Tracking</a><br/><small>IEEE CE2CT 2025</small></li>
+<li><a class="link" href="https://ieeexplore.ieee.org/document/11296255" rel="noreferrer" target="_blank">SPX: A Novel LLM-Based Framework for Explaining and Estimating User Story Points</a><br/><small>IEEE AIBThings 2025</small></li>
+<li><a class="link" href="https://ieeexplore.ieee.org/document/11296271" rel="noreferrer" target="_blank">CodeProphet: A Predictive LLM-Based Framework for Proactive Software Development Planning</a><br/><small>IEEE AIBThings 2025</small></li>
+<li><a class="link" href="https://ieeexplore.ieee.org/document/11007960" rel="noreferrer" target="_blank">Harnessing Kernel Tricks for Nonlinear Problem Solving: SVM Applications</a><br/><small>IEEE IRASET 2025</small></li>
+<li><a class="link" href="https://link.springer.com/chapter/10.1007/978-981-95-3841-6_14" rel="noreferrer" target="_blank">AI-Enhanced Pediatric Pneumonia Classification</a><br/><small>ICAMS 2025 • Springer Proceedings in Mathematics &amp; Statistics, Vol. 520</small></li>
+</ul>
+<p class="kv" style="margin-top:10px"><strong>3 peer-reviewed journal manuscripts</strong><br/><small>Scientific Reports • IEEE Access — accepted, revision, or under review</small></p>
+</div>
+</div>
+<div class="card sidebar-section" id="projects"><div class="body"><h4>SELECTED PROJECTS</h4>
+<p class="kv"><strong><a class="link" href="https://github.com/anisha-04/Face_Generation_What-s_under_the_Mask" rel="noreferrer" target="_blank">Face Generation: What’s Under the Mask</a></strong><br/><small>TensorFlow • Keras • GANs • 200K+ images • 90% real/fake accuracy</small></p>
+<p class="kv"><strong><a class="link" href="https://github.com/anisha-04/Prediction-of-Bike-share-users-per-hour" rel="noreferrer" target="_blank">Bike-Share User Prediction</a></strong><br/><small>17K+ records • KNN regression • 76% prediction accuracy</small></p>
+<p class="kv"><strong><a class="link" href="https://app.powerbi.com/view?r=eyJrIjoiMjBlYTUyMGYtODA0NS00MjJjLWI2MzMtNTFlMGJkMDU2MWRiIiwidCI6ImYwZmQzZjdhLTEyMDAtNDViMy1hMzRkLWNkMDcwYTI2NDg1ZiIsImMiOjZ9" rel="noreferrer" target="_blank">Walmart Sales Analytics Dashboard</a></strong><br/><small>Python • Power BI • ETL • Forecasting • 90% reduction in manual prediction time</small></p>
+</div></div><div class="card sidebar-section"><div class="body"><h4>PROFESSIONAL SERVICE</h4>
+<ul class="list-tight">
+<li>Program Committee — NortheastGenAI 2026</li>
+<li>NASA GL4HS 2025 — Judge for 11 student research presentations</li>
+<li>70+ peer reviews across ICML, IEEE, ACM, NeurIPS, AAMAS, COLM, RLC, and GICDL venues/workshops</li>
+</ul>
+</div></div><div class="card sidebar-section">
+<div class="body">
+<h4>CERTIFICATIONS &amp; HIGHLIGHTS</h4>
+<ul class="list-tight">
+<li>Microsoft Certified: Azure Data Scientist Associate</li>
+<li>Microsoft Certified: Azure AI Engineer Associate</li>
+<li>Stanford Online / DeepLearning.AI — Supervised Machine Learning</li><li>CodePath — Intermediate iOS Development</li>
+<li>CSUMB Magna Cum Laude • GPA 3.89/4.00</li>
+<li>CSUMB–Monterey Rotary Educational Scholarship recipient</li>
+</ul>
+<p class="footnote">Full profile: <a class="link" href="https://anishajadhav.com/" rel="noreferrer" target="_blank">anishajadhav.com</a></p>
+</div>
+</div>
+</aside>
+</div>
+</div>
+</body>
+</html>
